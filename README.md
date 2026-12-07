@@ -6,6 +6,13 @@ Think of it like a surge protector for creative software, worded truthfully: ope
 
 ![Creative Switchboard logo](assets/logo.png)
 
+## Demo
+
+![Creative Switchboard local terminal demo](demos/creative-switchboard.gif)
+
+Local terminal demo recorded Dec 2026; not tested inside the Grok app. It is a file walkthrough: this plugin is skill and rule files that a host AI app follows, so there is no executable code to run; the GIF shows its real files and its real front-matter check.
+
+
 ## Project status: done, pending, uncertain
 **Done**
 - 2026-10-20: v1.0.4 pins tested OpenTimelineIO versions, marks AAF output UNVERIFIED (read-back failed in testing), removes duplicate README sections, adds multi-language answers and 20 translated summaries (machine-made, not yet native-reviewed); Dropbox round-trip re-test PASS.
